@@ -5,3 +5,18 @@
 [[docs/Selection_001.png]]
 
 docs/Selection_001.png
+
+
+<div hidden>
+```
+@startuml firstDiagram
+
+Alice -> Bob: Hello
+Bob -> Alice: Hi!
+		
+@enduml
+```
+</div>
+
+![](firstDiagram.svg)
+
