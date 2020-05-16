@@ -6,20 +6,5 @@
 
 docs/Selection_001.png
 
-
-<div hidden>
-```
-@startuml firstDiagram
-
-Alice -> Bob: Hello
-Bob -> Alice: Hi!
-		
-@enduml
-```
-</div>
-
-![](firstDiagram.svg)
-
-
 ![Eye of Sauron](https://raw.github.com/damiandrzewicz/smart-home-server/master/docs/Selection_001.png)
 
