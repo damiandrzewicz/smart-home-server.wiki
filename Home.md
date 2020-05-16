@@ -1,11 +1,1 @@
-sequenceDiagram
-    participant Alice
-    participant Bob
-    Alice->>John: Hello John, how are you?
-    loop Healthcheck
-        John->>John: Fight against hypochondria
-    end
-    Note right of John: Rational thoughts <br/>prevail!
-    John-->>Alice: Great!
-    John->>Bob: How about you?
-    Bob-->>John: Jolly good!
+![Selection_001](https://user-images.githubusercontent.com/17557323/82121355-9ccb3480-978c-11ea-9a9f-c802f6153acc.png)
