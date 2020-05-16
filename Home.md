@@ -2,4 +2,6 @@
 
 ![test](docs/Selection_001.png)
 
+[[docs/Selection_001.png]]
+
 docs/Selection_001.png
